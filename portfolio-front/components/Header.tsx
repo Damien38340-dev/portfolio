@@ -21,6 +21,7 @@ export default function Header() {
   useEffect(() => {
     // Check system preference for dark mode
     if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- browser-only value, dark mode will be reworked in phase 3
       setDarkMode(true);
       document.documentElement.classList.add("dark");
     }
