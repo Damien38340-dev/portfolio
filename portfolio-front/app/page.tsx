@@ -21,7 +21,7 @@ interface NewProject {
 export default function Home() {
 
     const [projects, setProjects] = useState<Project[]>([]);
-    const [newProject, setNewProject] = useState<NewProject>({
+    const [newProject] = useState<NewProject>({
         title: "My Brand New Project",
         imageUrl: "/data/makeitgrowhomepage.png",
         websiteUrl: "https://darling-lily-98e101.netlify.app/",

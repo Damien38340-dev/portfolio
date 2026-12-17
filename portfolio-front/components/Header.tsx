@@ -8,7 +8,7 @@ export default function Header() {
     const [darkMode, setDarkMode] = useState(false);
     const [showHeader, setShowHeader] = useState(true); // State to manage visibility
     const [mouseActive, setMouseActive] = useState(true); // State to detect mouse activity
-    const [isMouseInNav, setIsMouseInNav] = useState(false); // State to check if mouse is in the navbar
+    const [isMouseInNav] = useState(false); // State to check if mouse is in the navbar
 
     //Handle mouse movement
     const handleMouseMove = () => {
@@ -25,16 +25,6 @@ export default function Header() {
 
         return () => clearTimeout(inactivityTimeout); // Clean up on component unmount
     }, [mouseActive, isMouseInNav]);
-
-    // Handle mouse entering and leaving the navbar
-    const handleMouseEnterNav = () => {
-        setIsMouseInNav(true); // Mouse entered the navbar
-        setMouseActive(true); // Reactivate mouse activity immediately
-    };
-
-    const handleMouseLeaveNav = () => {
-        setIsMouseInNav(false); // Mouse left the navbar
-    };
 
     // Handle mouse inactivity
     useEffect(() => {
