@@ -7,3 +7,15 @@ build/
 .env
 .env*.local
 .DS_Store
+
+### Personal documentation ###
+docs/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
