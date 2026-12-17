@@ -8,7 +8,7 @@ type ProjectProps = {
 
 export default function ProjectCard({title, description, links}: ProjectProps) {
     return (
-        <div className="bg-white p-4 shadow rounded-lg">
+        <div className="bg-white p-4 shadow-sm rounded-lg">
             <h3 className="text-xl font-bold mb-2">{title}</h3>
             <p className="text-gray-600 mb-4">{description}</p>
             <div className="mt-4 flex gap-4">

@@ -54,11 +54,11 @@ export default function Header() {
               Contact
             </Link>
           </li>
-          <li className="bg-amber-500 px-3 py-1 rounded">Language</li>
+          <li className="bg-amber-500 px-3 py-1 rounded-sm">Language</li>
           <li>
             <button
               onClick={toggleDarkMode}
-              className="p-2 rounded-md bg-gray-200 dark:bg-gray-700 transition-all"
+              className="p-2 rounded-md bg-gray-200 dark:bg-gray-700 transition-all cursor-pointer"
             >
               {darkMode ? "☀️ Light Mode" : "🌙 Dark Mode"}
             </button>

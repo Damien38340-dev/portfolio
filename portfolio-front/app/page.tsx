@@ -129,7 +129,7 @@ export default function Home() {
               name="firstName"
               id="firstName"
               required
-              className="border p-2 rounded"
+              className="border p-2 rounded-sm"
             />
           </div>
           <div className="flex flex-col">
@@ -141,7 +141,7 @@ export default function Home() {
               name="lastName"
               id="lastName"
               required
-              className="border p-2 rounded"
+              className="border p-2 rounded-sm"
             />
           </div>
           <div className="flex flex-col">
@@ -153,12 +153,12 @@ export default function Home() {
               name="email"
               id="email"
               required
-              className="border p-2 rounded"
+              className="border p-2 rounded-sm"
             />
           </div>
           <button
             type="submit"
-            className="bg-blue-500 text-white py-2 px-4 rounded"
+            className="bg-blue-500 text-white py-2 px-4 rounded-sm cursor-pointer"
           >
             Submit
           </button>
