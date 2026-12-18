@@ -1,0 +1,7 @@
+ALTER TABLE message
+    CHANGE COLUMN sender name VARCHAR(100) NOT NULL,
+    ADD COLUMN email VARCHAR(254) NOT NULL,
+    ADD COLUMN company VARCHAR(100),
+    MODIFY COLUMN content TEXT NOT NULL,
+    DROP COLUMN recipient,
+    CHANGE COLUMN send_at created_at DATETIME NOT NULL;

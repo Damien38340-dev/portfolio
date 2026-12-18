@@ -12,8 +12,6 @@ public interface MessageService {
 
     Message createMessage(Message message);
 
-    Message updateMessage(Long id, Message message);
-
     void deleteMessage(Long id);
 
 }

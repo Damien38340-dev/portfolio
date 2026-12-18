@@ -31,16 +31,6 @@ public class MessageServiceImpl implements MessageService {
     }
 
     @Override
-    public Message updateMessage(Long id, Message message) {
-        Message existingMessage = getMessageById(id);
-        existingMessage.setSender(message.getSender());
-        existingMessage.setRecipient(message.getRecipient());
-        existingMessage.setContent(message.getContent());
-        existingMessage.setSendAt(message.getSendAt());
-        return messageRepository.save(existingMessage);
-    }
-
-    @Override
     public void deleteMessage(Long id) {
         if (!messageRepository.existsById(id)) {
             throw new RuntimeException("Message not found with id: " + id);

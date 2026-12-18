@@ -31,11 +31,6 @@ public class MessageController {
         return ResponseEntity.ok(messageService.createMessage(message));
     }
 
-    @PutMapping("/{id}")
-    public ResponseEntity<Message> updateMessage(@PathVariable Long id, @RequestBody Message message) {
-        return ResponseEntity.ok(messageService.updateMessage(id, message));
-    }
-
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteMessage(@PathVariable Long id) {
         messageService.deleteMessage(id);
